@@ -1,0 +1,276 @@
+{
+	"id": "8920adbc-4d56-4766-95aa-6d2472523586",
+	"name": "Final project",
+	"timestamp": "2025-08-30T11:35:13.735Z",
+	"collection_id": "46063356-777f680d-3647-4c48-ac5f-45c7c24ac0b9",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 9,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2025-08-30T11:35:03.529Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "329503d1-722d-4955-95d8-03907c3bd636",
+			"name": "Получение информации об api key",
+			"url": "https://kinopoiskapiunofficial.tech/api/v1/api_keys/ed4d4651-cd8e-453b-b3e5-a3e50b64de6c",
+			"time": 529,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				529
+			],
+			"allTests": [
+				{
+					"Status code is 200": true
+				}
+			]
+		},
+		{
+			"id": "c14dd299-1282-4e6c-a79c-acfd7a2d909c",
+			"name": "Получение списка фильмов с ключевым словом game",
+			"url": "https://kinopoiskapiunofficial.tech/api/v2.2/films?order=RATING&type=ALL&ratingFrom=0&ratingTo=10&yearFrom=1000&yearTo=3000&keyword=game&page=1",
+			"time": 1614,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Body matches string": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Body matches string": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				1614
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Body matches string": true
+				}
+			]
+		},
+		{
+			"id": "d8580f4c-5d7b-4042-8c57-8250a7c3d157",
+			"name": "Получение информации о фильме по id",
+			"url": "https://kinopoiskapiunofficial.tech/api/v2.2/films/464963",
+			"time": 1094,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				1094
+			],
+			"allTests": [
+				{
+					"Status code is 200": true
+				}
+			]
+		},
+		{
+			"id": "cf0fdd25-b1b1-45e1-98db-1db238e5a52b",
+			"name": "Получение информации о фильме по id с невалидным значением",
+			"url": "https://kinopoiskapiunofficial.tech/api/v2.2/films/0",
+			"time": 150,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"Status code is 400": true
+			},
+			"testPassFailCounts": {
+				"Status code is 400": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				150
+			],
+			"allTests": [
+				{
+					"Status code is 400": true
+				}
+			]
+		},
+		{
+			"id": "fac49ccc-93aa-4cc6-a7f6-fe9833e570de",
+			"name": "Получение информации о фильме по id с пустым значением",
+			"url": "https://kinopoiskapiunofficial.tech/api/v2.2/films/",
+			"time": 115,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"Status code is 400": true
+			},
+			"testPassFailCounts": {
+				"Status code is 400": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				115
+			],
+			"allTests": [
+				{
+					"Status code is 400": true
+				}
+			]
+		},
+		{
+			"id": "43c051af-aa7f-45b7-8500-24682985273f",
+			"name": "Получение информации о фильме по id с нечисловым значением",
+			"url": "https://kinopoiskapiunofficial.tech/api/v2.2/films/game",
+			"time": 840,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"Status code is 400": true
+			},
+			"testPassFailCounts": {
+				"Status code is 400": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				840
+			],
+			"allTests": [
+				{
+					"Status code is 400": true
+				}
+			]
+		},
+		{
+			"id": "cebc5858-4372-4298-b5e6-112a392489ed",
+			"name": "Получение информации о фильме по id недопустимым методом post",
+			"url": "https://kinopoiskapiunofficial.tech/api/v2.2/films/464963",
+			"time": 557,
+			"responseCode": {
+				"code": 500,
+				"name": "Internal Server Error"
+			},
+			"tests": {
+				"Status code is 500": true
+			},
+			"testPassFailCounts": {
+				"Status code is 500": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				557
+			],
+			"allTests": [
+				{
+					"Status code is 500": true
+				}
+			]
+		},
+		{
+			"id": "c277e971-2421-4132-84e4-b4257a2295c6",
+			"name": "Получение списка фильмов с количеством id стран больше 1",
+			"url": "https://kinopoiskapiunofficial.tech/api/v2.2/films?countries=1,2,3&order=RATING&type=ALL&ratingFrom=0&ratingTo=10&yearFrom=1000&yearTo=3000&keyword=game&page=1",
+			"time": 1566,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"Status code is 400": true
+			},
+			"testPassFailCounts": {
+				"Status code is 400": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				1566
+			],
+			"allTests": [
+				{
+					"Status code is 400": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 6465,
+	"collection": {
+		"requests": [
+			{
+				"id": "329503d1-722d-4955-95d8-03907c3bd636",
+				"method": "GET"
+			},
+			{
+				"id": "c14dd299-1282-4e6c-a79c-acfd7a2d909c",
+				"method": "GET"
+			},
+			{
+				"id": "d8580f4c-5d7b-4042-8c57-8250a7c3d157",
+				"method": "GET"
+			},
+			{
+				"id": "cf0fdd25-b1b1-45e1-98db-1db238e5a52b",
+				"method": "GET"
+			},
+			{
+				"id": "fac49ccc-93aa-4cc6-a7f6-fe9833e570de",
+				"method": "GET"
+			},
+			{
+				"id": "43c051af-aa7f-45b7-8500-24682985273f",
+				"method": "GET"
+			},
+			{
+				"id": "cebc5858-4372-4298-b5e6-112a392489ed",
+				"method": "POST"
+			},
+			{
+				"id": "c277e971-2421-4132-84e4-b4257a2295c6",
+				"method": "GET"
+			}
+		]
+	}
+}
